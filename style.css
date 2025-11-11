@@ -1,0 +1,70 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  padding-top: 50px;
+  }
+  .conteneur{
+    width: 1024px;
+    background-color: #D9BFD8;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    height: 950px;
+    padding-bottom: 10px;
+    border-radius: 20px;
+  }
+  .section1{
+    display: flex;
+  }
+  .section2{
+    display: flex;
+  }
+    .card {
+      display: flex;
+      justify-content: space-between;
+      font-size: 30px;
+      padding: 10px;
+      margin: 8px;
+      border-radius: 10px;
+      background-color: white;
+      width: 300px;
+      height: 400px;
+      border: solid;
+      gap: 10px;
+    }
+    .entete{
+      height: 70px;
+      
+    }
+    .main{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 80px;
+      justify-content: center;
+      
+    }
+    .clubs1{
+      transform: rotate(180deg);
+    }
+    .pieds{
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      transform: rotate(180deg);
+      flex-direction: column-reverse;
+      height: 100%
+    }
+    .coeur, .carreau {
+       color: red; 
+       border: solid black;
+      }
+    .pique, .trefle { color: black; }
